@@ -13,6 +13,9 @@ from flask_cors import CORS
 from PIL import Image, UnidentifiedImageError
 from torchvision import transforms
 
+torch.set_num_threads(1)
+torch.set_num_interop_threads(1)
+
 
 ROOT_DIR = Path(__file__).resolve().parents[1]
 LEGACY_PROJECT_DIR = ROOT_DIR / "precision-agriculture-using-machine-learning"
